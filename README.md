@@ -112,7 +112,7 @@ The **Custom CSS** field is stored unfiltered by design — CSS is not HTML and 
 - Unit tests: `vendor/bin/phpunit -c phpunit.xml.dist` (needs Joomla's vendor autoloader; set `JOOMLA_ROOT` to a Joomla installation, or install `joomla/registry` locally).
 - Build the installable zip: `bash build/build.sh` (or `powershell -File build/build.ps1` on Windows) — output lands in `dist/`.
 
-Releases are automated: push a `vX.Y.Z` tag that matches the manifest version.
+Releases are automated: when a new `<version>` reaches `main` (with `update.xml` and `changelog.xml` bumped too), CI creates the `vX.Y.Z` tag and a GitHub release with the zip. Pushing a matching `vX.Y.Z` tag works as well.
 
 ## Changelog
 
