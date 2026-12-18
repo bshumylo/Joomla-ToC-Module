@@ -12,7 +12,7 @@
  * @subpackage  mod_toc
  *
  * @copyright   (C) 2026 Bohdan Shumylo
- * @license     GNU General Public License version 2 or later; see LICENSE.txt
+ * @license     GNU General Public License version 2 or later; see LICENSE
  */
 
 \defined('_JEXEC') or \define('_JEXEC', 1);
