@@ -4,6 +4,18 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-18
+
+### Fixed
+
+- Update server and changelog URLs now use the current repository name `Joomla-ToC-Module` instead of the old `Table-of-Contents-Module`, which only worked through a GitHub redirect.
+
+### Changed
+
+- Verified on Joomla 6.2.2. The manifest now declares the author e-mail and URL, and the license line points at `LICENSE`.
+- CI: PHP 8.3 and 8.4 matrix and a release metadata consistency check (manifest, `update.xml`, `changelog.xml`, tag).
+- `README.md` and `README.uk.md` follow the common structure with standardized author and license sections.
+
 ## [1.3.0] - 2026-08-12
 
 ### Fixed

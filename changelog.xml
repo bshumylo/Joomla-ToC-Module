@@ -3,6 +3,21 @@
     <changelog>
         <element>mod_toc</element>
         <type>module</type>
+        <version>1.3.1</version>
+        <fix>
+            <item>The update server and changelog addresses pointed at the old repository name (Table-of-Contents-Module). They now use Joomla-ToC-Module, so update checks no longer depend on a GitHub redirect.</item>
+        </fix>
+        <change>
+            <item>Verified on Joomla 6.2.2. The manifest now carries the author e-mail and URL.</item>
+            <item>CI runs on PHP 8.3 and 8.4 and checks that the manifest, update.xml, changelog.xml and the release tag carry the same version.</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0 or later and PHP 8.3 or later.</item>
+        </note>
+    </changelog>
+    <changelog>
+        <element>mod_toc</element>
+        <type>module</type>
         <version>1.3.0</version>
         <fix>
             <item>The administrator showed the raw string MOD_TOC_XML_DESCRIPTION instead of the module description. The key was only in the .sys language file, while the module edit page prints the manifest description after loading the ordinary language file. It is now in both files, in English and in Ukrainian.</item>

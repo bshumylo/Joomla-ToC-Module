@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Target: Joomla 6.1+ -->
 <extension type="module" client="site" method="upgrade">
     <name>MOD_TOC</name>
     <author>Bohdan Shumylo</author>
-    <creationDate>2026-08-12</creationDate>
+    <authorEmail>bshumylo@duck.com</authorEmail>
+    <authorUrl>https://github.com/bshumylo</authorUrl>
+    <creationDate>2026-12-18</creationDate>
     <copyright>(C) 2026 Bohdan Shumylo</copyright>
-    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
-    <version>1.3.0</version>
+    <license>GNU General Public License version 2 or later; see LICENSE</license>
+    <version>1.3.1</version>
     <description>MOD_TOC_XML_DESCRIPTION</description>
-    <changelogurl>https://raw.githubusercontent.com/bshumylo/Table-of-Contents-Module/main/changelog.xml</changelogurl>
+    <changelogurl>https://raw.githubusercontent.com/bshumylo/Joomla-ToC-Module/main/changelog.xml</changelogurl>
     <namespace path="src">Bshumylo\Module\Toc</namespace>
     <files>
         <folder module="mod_toc">services</folder>
@@ -172,6 +173,6 @@
         </fields>
     </config>
     <updateservers>
-        <server type="extension" priority="1" name="Table of Contents Module">https://raw.githubusercontent.com/bshumylo/Table-of-Contents-Module/main/update.xml</server>
+        <server type="extension" priority="1" name="Table of Contents Module">https://raw.githubusercontent.com/bshumylo/Joomla-ToC-Module/main/update.xml</server>
     </updateservers>
 </extension>
