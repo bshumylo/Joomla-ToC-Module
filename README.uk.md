@@ -1,6 +1,11 @@
 # Table of Contents (модуль Joomla!)
 
-[In English](README.md)
+[English](README.md)
+
+[![Release](https://img.shields.io/github/v/release/bshumylo/Joomla-ToC-Module)](https://github.com/bshumylo/Joomla-ToC-Module/releases/latest)
+![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
+![PHP](https://img.shields.io/badge/PHP-8.3%2B-777bb4)
+[![License](https://img.shields.io/badge/license-GPL--2.0--or--later-green)](LICENSE)
 
 Нативний модуль сайту для Joomla! 6, який автоматично будує **зміст статті** із заголовків матеріалу, що зараз переглядається. Список збирається у браузері з уже відрендереного тексту, тому працює з будь-яким редактором, будь-якими контент-плагінами та будь-якою розміткою заголовків — нічого не зберігається й нічого не парситься на сервері.
 
@@ -27,6 +32,10 @@
 3. Перейдіть у **Матеріали → Модулі сайту**, створіть модуль **Table of Contents**, призначте йому позицію та пункти меню зі статтями.
 
 Модуль виводиться лише на сторінках матеріалів `com_content`; на решті сторінок він не дає жодного виводу.
+
+## Оновлення
+
+Маніфест містить `<changelogurl>`, тому номер версії у **Система → Керування → Розширення** є кнопкою, яка відкриває нотатки випуску для встановленої версії. Дані читаються з [`changelog.xml`](changelog.xml) у цьому репозиторії. `<updateservers>` вказує на [`update.xml`](update.xml), тому Joomla також пропонує оновлення в **Система → Оновлення → Розширення**.
 
 ## Налаштування
 
@@ -98,15 +107,23 @@ templates/<ваш-шаблон>/html/mod_toc/default.php
 
 Поле **Custom CSS** свідомо зберігається без фільтрації — CSS не є HTML, і стандартний фільтр рядків Joomla зіпсував би коректні декларації. Значення санітизується при кожному рендері перед виводом: вирізаються вихід із селектора, фігурні дужки, коментарі, at-правила та застарілі вектори «скрипт у CSS». Тож навіть оператор із правами редагування модуля не може вставити розмітку чи скрипт у сторінку.
 
-## Changelog в адмінці
-
-Маніфест містить `<changelogurl>`, тому номер версії у **Система → Керування → Розширення** є кнопкою, яка відкриває нотатки випуску для встановленої версії. Дані читаються з [`changelog.xml`](changelog.xml) у цьому репозиторії. `<updateservers>` вказує на [`update.xml`](update.xml), тому Joomla також пропонує оновлення в **Система → Оновлення → Розширення**.
-
-## Розробка й тестування
+## Розробка
 
 - Юніт-тести: `vendor/bin/phpunit -c phpunit.xml.dist` (потрібен vendor-автозавантажувач Joomla; вкажіть `JOOMLA_ROOT` або встановіть `joomla/registry` локально).
 - Збірка інсталяційного zip: `bash build/build.sh` (або `powershell -File build/build.ps1` у Windows) — результат у `dist/`.
 
+Випуски автоматизовано: надішліть тег `vX.Y.Z`, що збігається з версією в маніфесті.
+
+## Історія змін
+
+Див. [CHANGELOG.md](CHANGELOG.md).
+
+## Автор
+
+**Bohdan Shumylo** — [github.com/bshumylo](https://github.com/bshumylo)
+
 ## Ліцензія
 
-[GNU General Public License v2.0 or later](LICENSE) — © 2026 Bohdan Shumylo.
+GNU General Public License v2.0 або новіша — див. [LICENSE](LICENSE).
+
+© 2026 Bohdan Shumylo

@@ -2,6 +2,11 @@
 
 [Українською](README.uk.md)
 
+[![Release](https://img.shields.io/github/v/release/bshumylo/Joomla-ToC-Module)](https://github.com/bshumylo/Joomla-ToC-Module/releases/latest)
+![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
+![PHP](https://img.shields.io/badge/PHP-8.3%2B-777bb4)
+[![License](https://img.shields.io/badge/license-GPL--2.0--or--later-green)](LICENSE)
+
 A native Joomla! 6 site module that automatically builds a **table of contents** from the headings of the article being viewed. The list is assembled in the browser from the rendered article, so it works with any editor, any third-party content plugin and any heading markup — nothing is stored, nothing is parsed server-side.
 
 ## Features
@@ -27,6 +32,10 @@ A native Joomla! 6 site module that automatically builds a **table of contents**
 3. Go to **Content → Site Modules**, create a new **Table of Contents** module, assign it to a position and to the menu items with articles.
 
 The module renders only on `com_content` article views; on any other page it produces no output at all.
+
+## Updates
+
+The manifest declares a `<changelogurl>`, so the version number in **System → Manage → Extensions** is a button that opens the release notes for the installed version. The data is read from [`changelog.xml`](changelog.xml) in this repository. `<updateservers>` points at [`update.xml`](update.xml), so Joomla also offers in-place updates under **System → Update → Extensions**.
 
 ## Configuration
 
@@ -98,15 +107,23 @@ templates/<your-template>/html/mod_toc/default.php
 
 The **Custom CSS** field is stored unfiltered by design — CSS is not HTML and Joomla's string filter would mangle valid declarations. The value is sanitised on every render before it is echoed: selector break-outs, braces, comments, at-rules and the legacy script-in-CSS vectors are stripped, so an operator with edit rights on the module cannot inject markup or script into the page.
 
-## Changelog in the administrator
-
-The manifest declares a `<changelogurl>`, so the version number in **System → Manage → Extensions** is a button that opens the release notes for the installed version. The data is read from [`changelog.xml`](changelog.xml) in this repository. `<updateservers>` points at [`update.xml`](update.xml), so Joomla also offers in-place updates under **System → Update → Extensions**.
-
-## Development & testing
+## Development
 
 - Unit tests: `vendor/bin/phpunit -c phpunit.xml.dist` (needs Joomla's vendor autoloader; set `JOOMLA_ROOT` to a Joomla installation, or install `joomla/registry` locally).
 - Build the installable zip: `bash build/build.sh` (or `powershell -File build/build.ps1` on Windows) — output lands in `dist/`.
 
+Releases are automated: push a `vX.Y.Z` tag that matches the manifest version.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Author
+
+**Bohdan Shumylo** — [github.com/bshumylo](https://github.com/bshumylo)
+
 ## License
 
-[GNU General Public License v2.0 or later](LICENSE) — © 2026 Bohdan Shumylo.
+GNU General Public License v2.0 or later — see [LICENSE](LICENSE).
+
+© 2026 Bohdan Shumylo
