@@ -112,7 +112,7 @@ templates/<ваш-шаблон>/html/mod_toc/default.php
 - Юніт-тести: `vendor/bin/phpunit -c phpunit.xml.dist` (потрібен vendor-автозавантажувач Joomla; вкажіть `JOOMLA_ROOT` або встановіть `joomla/registry` локально).
 - Збірка інсталяційного zip: `bash build/build.sh` (або `powershell -File build/build.ps1` у Windows) — результат у `dist/`.
 
-Випуски автоматизовано: надішліть тег `vX.Y.Z`, що збігається з версією в маніфесті.
+Випуски автоматизовано: коли нова `<version>` потрапляє в `main` (разом з оновленими `update.xml` і `changelog.xml`), CI сам створює тег `vX.Y.Z` і GitHub-реліз із zip. Можна також надіслати відповідний тег `vX.Y.Z`.
 
 ## Історія змін
 
